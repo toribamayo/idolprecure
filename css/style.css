@@ -1,0 +1,536 @@
+@charset "UTF-8";
+body{
+  font-family: "Kaisei Opti", serif;
+  font-weight: 400;
+  font-style: normal;
+    line-height: 1.7;
+    font-size: 16px;
+    color: #000;
+    background: url(../img/SVG/back.svg);
+}
+@media screen and (max-width:767px){
+    .top main .visual{
+        width: 100%;
+    }
+}
+/*header*/
+header{
+    display: flex;
+    background-color: #fff;
+    height: 70px;
+}
+header h1{
+    margin: -15px;
+    padding: 0;
+    display: flex;
+}
+header nav ul{
+    list-style-type: none;
+    margin: auto;
+    padding: 0;
+    display: flex;
+    font-size: 30px;
+}
+header nav ul li{
+    border-right: 2px solid #fc5697;
+}
+header nav ul li a,
+header nav ul li a:link,
+header nav ul li a:visited{
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #fc5697;
+}
+header nav ul li a:hover{
+    color: #f4b2c0;
+}
+
+/*main*/
+main{
+    text-align: center;
+}
+/*TOP*/
+.top main .visual{
+    margin: auto;
+    width: 1200px;
+    height: 2025.8864px;
+    background: url(../img/1x/mainvisual_2.png)no-repeat center top;
+}
+.top main .visual p{
+    padding-top: 100px;
+    height: auto;
+    text-align: center;
+}
+/*movie*/
+.movie{
+    text-align: center;
+    width: 70%;
+    background-color: #fff;
+    margin: auto;
+    padding-bottom: 50px;
+    border-radius: 87.6522px;
+}
+.movie h2{
+    font-size: 40px;
+    margin: 20px;
+    text-align: center;
+    background: url(../img/SVG/white_1.svg)no-repeat center top;
+}
+/*story*/
+.story{
+    text-align: center;
+    width: 70%;
+    background-color: #fff;
+    margin: auto;
+    border-radius: 87.6522px;    
+}
+.story h2{
+    color: #fff;
+    font-size: 40px;
+    text-align: center;
+    background: url(../img/SVG/black_1.svg)no-repeat center top;
+}
+.story h1{
+    padding-bottom: 50px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+.story h1 a{
+    font-size: 45px;
+}
+.uta{
+    color: #f4b2c0;
+}
+.pure{
+    color: aquamarine;
+}
+.purecura{
+    color: #fc5697;
+}
+.kira{
+    border-bottom: 2px solid#fc5697;
+}
+/*footer*/
+footer{
+    display: flex;
+    background-color: #fff;
+    height: 70px;
+}
+footer nav ul{
+    list-style-type: none;
+    margin: auto;
+    padding: 0;
+    display: flex;
+    font-size: 30px;
+}
+footer nav ul li{
+    border-right: 2px solid #fc5697;
+}
+footer nav ul li a,
+footer nav ul li a:link,
+footer nav ul li a:visited{
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #fc5697;
+}
+footer nav ul li a:hover{
+    color: #f4b2c0;
+}
+.tanaka{
+    text-align: right;
+    position: fixed;
+    bottom: -10%;
+    right: -3%;
+}
+.copyrigth{
+    margin: auto 0 0 auto;
+    color: #fc5697;
+}
+/*character*/
+.character{
+    align-content: center;
+    width: 70%;
+    background-color: #fff;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 87.6522px;
+    padding-bottom: 50px;
+}
+.character h1{
+    font-size: 40px;
+    margin: 30px;
+    text-align: center;
+    background: url(../img/SVG/white_1.svg)no-repeat center top;
+}
+table{
+    font-size: 25px;
+    width: 45%;
+    padding: 20px;
+    margin: 0px 40px 30px 0px;
+}
+/*idol*/
+.idol{
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    margin: 40px;
+}
+.idol th{
+    font-size: 30px;
+    padding: 10px;
+    color: #fff;
+    background: #fc5493;
+    border-radius: 87.6522px;
+}
+.idol td{
+    padding: 10px;
+    color: #fff;
+    border-radius: 87.6522px;
+}
+.idol tr:nth-child(even) td{
+    background: #ffc7f2;
+}
+.idol tr:nth-child(odd) td{
+    background: #fc5493;
+}
+.idol2 {
+  cursor: pointer;
+  height: 35%;
+  margin-inline: auto;
+  margin: 50px;
+  margin-top: -40px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform .7s;
+  width: 35%;
+}
+/* 画像のスタイル */
+.idol2 img {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  height: auto;
+  left: 0;
+  position: absolute;
+  width: 100%;
+}
+/* 2枚目の画像は最初裏返し */
+.idol2 img:last-of-type {
+  transform: rotateY( 180deg );
+}
+/* hoverすると2枚とも回転 */
+.idol2:hover {
+  transform: rotateY( 180deg );
+}
+/*wink*/
+.wink{
+    padding: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+    margin: 40px;
+    margin-left: auto;
+}
+.wink th{
+    font-size: 30px;
+    padding: 10px;
+    color: #fff;
+    background: #0a5cda;
+    border-radius: 87.6522px;
+}
+.wink td{
+    padding: 10px;
+    color: #fff;
+    border-radius: 87.6522px;
+}
+.wink tr:nth-child(even) td{
+    background: #81dbfb;
+}
+.wink tr:nth-child(odd) td{
+    background: #0a5cda;
+}
+.wink2 {
+  cursor: pointer;
+  height: 35%;
+  margin-inline: auto;
+  margin: 50px;
+  margin-top: -40px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform .7s;
+  width: 35%;
+}
+/* 画像のスタイル */
+.wink2 img {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  height: auto;
+  left: 0;
+  position: absolute;
+  width: 100%;
+}
+/* 2枚目の画像は最初裏返し */
+.wink2 img:last-of-type {
+  transform: rotateY( 180deg );
+}
+/* hoverすると2枚とも回転 */
+.wink2:hover {
+  transform: rotateY( 180deg );
+}
+/*kyun*/
+.kyunkyun{
+    padding: auto;
+    width: 100%;
+    display: flex;
+    margin: 40px;
+}
+.kyunkyun th{
+    font-size: 30px;
+    padding: 10px;
+    color: #fff;
+    background: #934af5;
+    border-radius: 87.6522px;
+}
+.kyunkyun td{
+    padding: 10px;
+    color: #fff;
+    border-radius: 87.6522px;
+}
+.kyunkyun tr:nth-child(even) td{
+    background: #f2bcff;
+}
+.kyunkyun tr:nth-child(odd) td{
+    background: #934af5;
+}
+.kyunkyun2 {
+  cursor: pointer;
+  height: 35%;
+  margin-inline: auto;
+  margin: 50px;
+  margin-top: -40px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform .7s;
+  width: 35%;
+}
+/* 画像のスタイル */
+.kyunkyun2 img {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  height: auto;
+  left: 0;
+  position: absolute;
+  width: 100%;
+}
+/* 2枚目の画像は最初裏返し */
+.kyunkyun2 img:last-of-type {
+  transform: rotateY( 180deg );
+}
+/* hoverすると2枚とも回転 */
+.kyunkyun2:hover {
+  transform: rotateY( 180deg );
+}
+/*zukyuun*/
+.zukyuun{
+    padding: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+    margin: 40px;
+    margin-left: auto;
+}
+.zukyuun th{
+    font-size: 30px;
+    padding: 10px;
+    color: #fff;
+    background: #d3d4d5;
+    border-radius: 87.6522px;
+}
+.zukyuun td{
+    padding: 10px;
+    color: #fff;
+    border-radius: 87.6522px;
+}
+.zukyuun tr:nth-child(even) td{
+    background: #a5f3ba;
+}
+.zukyuun tr:nth-child(odd) td{
+    background: #d3d4d5;
+}
+.zukyuun2 {
+  cursor: pointer;
+  height: 35%;
+  margin-inline: auto;
+  margin: 50px;
+  margin-top: -40px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform .7s;
+  width: 35%;
+}
+/* 画像のスタイル */
+.zukyuun2 img {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  height: auto;
+  left: 0;
+  position: absolute;
+  width: 100%;
+}
+/* 2枚目の画像は最初裏返し */
+.zukyuun2 img:last-of-type {
+  transform: rotateY( 180deg );
+}
+/* hoverすると2枚とも回転 */
+.zukyuun2:hover {
+  transform: rotateY( 180deg );
+}
+/*kiss*/
+.kiss{
+    padding: auto;
+    width: 100%;
+    display: flex;
+    margin: 40px;
+}
+.kiss th{
+    font-size: 30px;
+    padding: 10px;
+    color: #fff;
+    background: #5f5a64;
+    border-radius: 87.6522px;
+}
+.kiss td{
+    padding: 10px;
+    color: #fff;
+    border-radius: 87.6522px;
+}
+.kiss tr:nth-child(even) td{
+    background: #ffc5ed;
+}
+.kiss tr:nth-child(odd) td{
+    background: #5f5a64;
+}
+.kiss2 {
+  cursor: pointer;
+  height: 35%;
+  margin-inline: auto;
+  margin: 50px;
+  margin-top: -40px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform .7s;
+  width: 35%;
+}
+/* 画像のスタイル */
+.kiss2 img {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  height: auto;
+  left: 0;
+  position: absolute;
+  width: 100%;
+}
+/* 2枚目の画像は最初裏返し */
+.kiss2 img:last-of-type {
+  transform: rotateY( 180deg );
+}
+/* hoverすると2枚とも回転 */
+.kiss2:hover {
+  transform: rotateY( 180deg );
+}
+/*tellme*/
+.character2{
+    width: 70%;
+    background-color: #fff;
+    margin: auto;
+    margin-bottom: 20px;
+    border-radius: 87.6522px;
+    padding-bottom: 50px;
+}
+.character2 h1{
+    font-size: 40px;
+    margin: 30px;
+    text-align: center;
+    background: url(../img/SVG/black_1.svg)no-repeat center top;
+    color: #fff;
+}
+.character2 dl,.character2 p{
+    font-size: 40px;
+    margin: auto;
+}
+textarea{
+    width: 50%;
+    font-size: 35px;
+}
+input[type="submit"]{
+    padding: 1% 2%;
+    background: #fc5697;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 87.6522px;
+    margin-left: 40%;
+    margin-top: 1%;
+}
+/*about*/
+/*song*/
+.song{
+    text-align: center;
+    width: 70%;
+    background-color: #fff;
+    padding:auto;
+    margin: auto;
+    margin-bottom: 20px;
+    border-radius: 87.6522px;
+}
+.song h1{
+    font-size: 40px;
+    margin: 20px;
+    text-align: center;
+    background: url(../img/SVG/white_1.svg)no-repeat center top;
+}
+.song dt{
+    font-weight: bold;
+    color: #fc5697;
+}
+/*stage*/
+.stage{
+    text-align: center;
+    width: 70%;
+    background-color: #fff;
+    padding:auto;
+    margin: auto;
+    margin-bottom: 20px;
+    border-radius: 87.6522px;
+}
+.stage h1{
+    color: #fff;
+    font-size: 40px;
+    text-align: center;
+    background: url(../img/SVG/black_1.svg)no-repeat center top;
+}
+.stage dt{
+    font-weight: bold;
+    color: #fc5697;
+}
+/*mv*/
+.mv{
+    text-align: center;
+    width: 70%;
+    background-color: #fff;
+    padding:auto;
+    margin: auto;
+    margin-bottom: 20px;
+    border-radius: 87.6522px;
+}
+.mv h1{
+    font-size: 40px;
+    margin: 20px;
+    text-align: center;
+    background: url(../img/SVG/white_1.svg)no-repeat center top;
+}
+.mv dt{
+    font-weight: bold;
+    color: #fc5697;
+}

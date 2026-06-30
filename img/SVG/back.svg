@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_2" data-name="レイヤー 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 375 2000">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#_名称未設定グラデーション_389);
+        opacity: .76;
+      }
+
+      .cls-2 {
+        fill: #da317f;
+        opacity: .5;
+      }
+
+      .cls-3 {
+        fill: url(#_名称未設定グラデーション_843);
+        opacity: .65;
+      }
+
+      .cls-4 {
+        fill: #fff;
+        stroke: #fff;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-5 {
+        fill: none;
+      }
+
+      .cls-6 {
+        fill: url(#_新規パターンスウォッチ_3);
+      }
+
+      .cls-7 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <linearGradient id="_名称未設定グラデーション_389" data-name="名称未設定グラデーション 389" x1="187.5" y1="0" x2="187.5" y2="2000" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ed88aa"/>
+      <stop offset=".5" stop-color="#7e549f"/>
+      <stop offset="1" stop-color="#0054a7"/>
+    </linearGradient>
+    <clipPath id="clippath">
+      <rect class="cls-5" x="0" y="0" width="285" height="285"/>
+    </clipPath>
+    <pattern id="_新規パターンスウォッチ_3" data-name="新規パターンスウォッチ 3" x="0" y="0" width="285" height="285" patternTransform="translate(2669 -2492)" patternUnits="userSpaceOnUse" viewBox="0 0 285 285">
+      <g>
+        <rect class="cls-5" x="0" width="285" height="285"/>
+        <g class="cls-7">
+          <g>
+            <polygon class="cls-2" points="345.86 233.73 345.85 273.73 -57.2 273.67 -57.19 233.67 345.86 233.73"/>
+            <polygon class="cls-2" points="345.87 161.73 345.86 201.73 -57.19 201.67 -57.18 161.67 345.87 161.73"/>
+            <polygon class="cls-2" points="345.88 89.73 345.87 129.73 -57.18 129.67 -57.17 89.67 345.88 89.73"/>
+            <polygon class="cls-2" points="345.89 17.73 345.88 57.73 -57.17 57.67 -57.16 17.67 345.89 17.73"/>
+            <rect class="cls-2" x="14.22" y="-58.67" width="40" height="403.05"/>
+            <rect class="cls-2" x="86.22" y="-58.66" width="40" height="403.05"/>
+            <rect class="cls-2" x="158.22" y="-58.65" width="40" height="403.05"/>
+            <rect class="cls-2" x="230.22" y="-58.64" width="40" height="403.05"/>
+            <line class="cls-4" x1="143.5" y1="-58.66" x2="143.84" y2="344.39"/>
+            <line class="cls-4" x1="212.35" y1="-58.3" x2="212.69" y2="344.76"/>
+            <line class="cls-4" x1="69.71" y1="-58.51" x2="70.06" y2="344.54"/>
+            <line class="cls-4" x1="295.99" y1="-55.66" x2="296.33" y2="347.39"/>
+            <line class="cls-4" x1="-57.41" y1="298.05" x2="345.65" y2="297.71"/>
+            <line class="cls-4" x1="-56.69" y1="218.15" x2="346.36" y2="217.81"/>
+            <line class="cls-4" x1="-56.69" y1="143.19" x2="346.36" y2="142.85"/>
+            <line class="cls-4" x1="-57.39" y1="73.19" x2="345.66" y2="72.85"/>
+            <line class="cls-4" x1="-50.31" y1="-13.08" x2="352.74" y2="-13.42"/>
+            <line class="cls-4" x1="-15.85" y1="-59.22" x2="-15.5" y2="343.83"/>
+          </g>
+        </g>
+      </g>
+    </pattern>
+    <linearGradient id="_名称未設定グラデーション_843" data-name="名称未設定グラデーション 843" x1="187.5" y1="2000" x2="187.5" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00499f"/>
+      <stop offset=".4" stop-color="#6e5ea3" stop-opacity=".57"/>
+      <stop offset=".81" stop-color="#d673a7" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#ff7ba9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g id="_企画" data-name="企画">
+    <g>
+      <rect class="cls-1" width="375" height="2000"/>
+      <rect class="cls-6" width="375" height="2000"/>
+      <rect class="cls-3" width="375" height="2000"/>
+    </g>
+  </g>
+</svg>

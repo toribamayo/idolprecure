@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_2" data-name="レイヤー 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1185.09 2073">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="_企画" data-name="企画">
+    <rect class="cls-1" width="1185.09" height="2025.89" rx="87.65" ry="87.65"/>
+    <image width="1500" height="2180" transform="translate(.3 351.54) scale(.79)" xlink:href="../../../画像/トップ画像.png"/>
+  </g>
+</svg>
